@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Scratch Game</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #000;  /* you can change background color */
+    }
+    /* Container to maintain aspect ratio if needed */
+    .game-container {
+      width: 100%;
+      max-width: 600px;  /* you can adjust maximum width */
+      aspect-ratio: 4/3;  /* adjust to match your game’s design ratio (width:height) */
+      position: relative;
+    }
+    .game-container iframe {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="game-container">
+    <iframe
+      src="https://scratch.mit.edu/projects/1208827938/embed"
+      allowfullscreen
+      allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+    ></iframe>
+  </div>
+</body>
+</html>
